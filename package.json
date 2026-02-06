@@ -1,0 +1,81 @@
+{
+  "name": "clawskills-strands",
+  "version": "0.1.0",
+  "description": "Convert OpenClaw skills (markdown documentation) to executable Strands Agents tools",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./loader": {
+      "import": "./dist/loader.js",
+      "types": "./dist/loader.d.ts"
+    },
+    "./converter": {
+      "import": "./dist/converter.js",
+      "types": "./dist/converter.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest",
+    "test:watch": "vitest --watch",
+    "test:coverage": "vitest --coverage",
+    "lint": "eslint src --ext .ts",
+    "format": "prettier --write \"src/**/*.ts\"",
+    "example": "tsx examples/run-example.ts",
+    "prepublishOnly": "npm run build && npm run test"
+  },
+  "keywords": [
+    "strands",
+    "strands-agents",
+    "openclaw",
+    "skills",
+    "tools",
+    "converter",
+    "ai-agents",
+    "agentic-ai"
+  ],
+  "author": "Vivek Raja",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Vivek0712/clawskills-strands.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Vivek0712/clawskills-strands/issues"
+  },
+  "homepage": "https://github.com/Vivek0712/clawskills-strands#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "@strands-agents/sdk": "*",
+    "json5": "^2.2.3",
+    "openai": "^6.18.0",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@typescript-eslint/eslint-plugin": "^6.19.0",
+    "@typescript-eslint/parser": "^6.19.0",
+    "eslint": "^8.56.0",
+    "prettier": "^3.2.4",
+    "tsx": "^4.21.0",
+    "typescript": "^5.3.3",
+    "vitest": "^1.2.0"
+  },
+  "peerDependencies": {
+    "@strands-agents/sdk": "*"
+  }
+}

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+coverage/
+.nyc_output/
+*.tsbuildinfo
+.env
+.env.local
+package-lock.json

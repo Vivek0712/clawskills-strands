@@ -1,0 +1,11 @@
+src/
+test/
+examples/
+*.test.ts
+*.config.*
+tsconfig.json
+.gitignore
+.github/
+.vscode/
+.idea/
+

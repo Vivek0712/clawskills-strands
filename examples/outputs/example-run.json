@@ -1,0 +1,529 @@
+{
+  "timestamp": "2026-02-06T07:38:16.377Z",
+  "skillsLoaded": 52,
+  "toolsCreated": 52,
+  "skills": [
+    {
+      "name": "1password",
+      "description": "Set up and use 1Password CLI (op). Use when installing the CLI, enabling desktop app integration, signing in (single or multi-account), or reading/injecting/running secrets via op.",
+      "source": "bundled"
+    },
+    {
+      "name": "apple-notes",
+      "description": "Manage Apple Notes via the `memo` CLI on macOS (create, view, edit, delete, search, move, and export notes). Use when a user asks OpenClaw to add a note, list notes, search notes, or manage note folders.",
+      "source": "bundled"
+    },
+    {
+      "name": "apple-reminders",
+      "description": "Manage Apple Reminders via the `remindctl` CLI on macOS (list, add, edit, complete, delete). Supports lists, date filters, and JSON/plain output.",
+      "source": "bundled"
+    },
+    {
+      "name": "bear-notes",
+      "description": "Create, search, and manage Bear notes via grizzly CLI.",
+      "source": "bundled"
+    },
+    {
+      "name": "bird",
+      "description": "X/Twitter CLI for reading, searching, posting, and engagement via cookies.",
+      "source": "bundled"
+    },
+    {
+      "name": "blogwatcher",
+      "description": "Monitor blogs and RSS/Atom feeds for updates using the blogwatcher CLI.",
+      "source": "bundled"
+    },
+    {
+      "name": "blucli",
+      "description": "BluOS CLI (blu) for discovery, playback, grouping, and volume.",
+      "source": "bundled"
+    },
+    {
+      "name": "bluebubbles",
+      "description": "Use when you need to send or manage iMessages via BlueBubbles (recommended iMessage integration). Calls go through the generic message tool with channel=\"bluebubbles\".",
+      "source": "bundled"
+    },
+    {
+      "name": "camsnap",
+      "description": "Capture frames or clips from RTSP/ONVIF cameras.",
+      "source": "bundled"
+    },
+    {
+      "name": "clawhub",
+      "description": "Use the ClawHub CLI to search, install, update, and publish agent skills from clawhub.com. Use when you need to fetch new skills on the fly, sync installed skills to latest or a specific version, or publish new/updated skill folders with the npm-installed clawhub CLI.",
+      "source": "bundled"
+    },
+    {
+      "name": "coding-agent",
+      "description": "Run Codex CLI, Claude Code, OpenCode, or Pi Coding Agent via background process for programmatic control.",
+      "source": "bundled"
+    },
+    {
+      "name": "discord",
+      "description": "Use when you need to control Discord from OpenClaw via the discord tool: send messages, react, post or upload stickers, upload emojis, run polls, manage threads/pins/search, create/edit/delete channels and categories, fetch permissions or member/role/channel info, set bot presence/activity, or handle moderation actions in Discord DMs or channels.",
+      "source": "bundled"
+    },
+    {
+      "name": "eightctl",
+      "description": "Control Eight Sleep pods (status, temperature, alarms, schedules).",
+      "source": "bundled"
+    },
+    {
+      "name": "food-order",
+      "description": "Reorder Foodora orders + track ETA/status with ordercli. Never confirm without explicit user approval. Triggers: order food, reorder, track ETA.",
+      "source": "bundled"
+    },
+    {
+      "name": "gemini",
+      "description": "Gemini CLI for one-shot Q&A, summaries, and generation.",
+      "source": "bundled"
+    },
+    {
+      "name": "gifgrep",
+      "description": "Search GIF providers with CLI/TUI, download results, and extract stills/sheets.",
+      "source": "bundled"
+    },
+    {
+      "name": "github",
+      "description": "Interact with GitHub using the `gh` CLI. Use `gh issue`, `gh pr`, `gh run`, and `gh api` for issues, PRs, CI runs, and advanced queries.",
+      "source": "bundled"
+    },
+    {
+      "name": "gog",
+      "description": "Google Workspace CLI for Gmail, Calendar, Drive, Contacts, Sheets, and Docs.",
+      "source": "bundled"
+    },
+    {
+      "name": "goplaces",
+      "description": "Query Google Places API (New) via the goplaces CLI for text search, place details, resolve, and reviews. Use for human-friendly place lookup or JSON output for scripts.",
+      "source": "bundled"
+    },
+    {
+      "name": "healthcheck",
+      "description": "Host security hardening and risk-tolerance configuration for OpenClaw deployments. Use when a user asks for security audits, firewall/SSH/update hardening, risk posture, exposure review, OpenClaw cron scheduling for periodic checks, or version status checks on a machine running OpenClaw (laptop, workstation, Pi, VPS).",
+      "source": "bundled"
+    },
+    {
+      "name": "himalaya",
+      "description": "CLI to manage emails via IMAP/SMTP. Use `himalaya` to list, read, write, reply, forward, search, and organize emails from the terminal. Supports multiple accounts and message composition with MML (MIME Meta Language).",
+      "source": "bundled"
+    },
+    {
+      "name": "imsg",
+      "description": "iMessage/SMS CLI for listing chats, history, watch, and sending.",
+      "source": "bundled"
+    },
+    {
+      "name": "local-places",
+      "description": "Search for places (restaurants, cafes, etc.) via Google Places API proxy on localhost.",
+      "source": "bundled"
+    },
+    {
+      "name": "mcporter",
+      "description": "Use the mcporter CLI to list, configure, auth, and call MCP servers/tools directly (HTTP or stdio), including ad-hoc servers, config edits, and CLI/type generation.",
+      "source": "bundled"
+    },
+    {
+      "name": "model-usage",
+      "description": "Use CodexBar CLI local cost usage to summarize per-model usage for Codex or Claude, including the current (most recent) model or a full model breakdown. Trigger when asked for model-level usage/cost data from codexbar, or when you need a scriptable per-model summary from codexbar cost JSON.",
+      "source": "bundled"
+    },
+    {
+      "name": "nano-banana-pro",
+      "description": "Generate or edit images via Gemini 3 Pro Image (Nano Banana Pro).",
+      "source": "bundled"
+    },
+    {
+      "name": "nano-pdf",
+      "description": "Edit PDFs with natural-language instructions using the nano-pdf CLI.",
+      "source": "bundled"
+    },
+    {
+      "name": "notion",
+      "description": "Notion API for creating and managing pages, databases, and blocks.",
+      "source": "bundled"
+    },
+    {
+      "name": "obsidian",
+      "description": "Work with Obsidian vaults (plain Markdown notes) and automate via obsidian-cli.",
+      "source": "bundled"
+    },
+    {
+      "name": "openai-image-gen",
+      "description": "Batch-generate images via OpenAI Images API. Random prompt sampler + `index.html` gallery.",
+      "source": "bundled"
+    },
+    {
+      "name": "openai-whisper",
+      "description": "Local speech-to-text with the Whisper CLI (no API key).",
+      "source": "bundled"
+    },
+    {
+      "name": "openai-whisper-api",
+      "description": "Transcribe audio via OpenAI Audio Transcriptions API (Whisper).",
+      "source": "bundled"
+    },
+    {
+      "name": "openhue",
+      "description": "Control Philips Hue lights/scenes via the OpenHue CLI.",
+      "source": "bundled"
+    },
+    {
+      "name": "oracle",
+      "description": "Best practices for using the oracle CLI (prompt + file bundling, engines, sessions, and file attachment patterns).",
+      "source": "bundled"
+    },
+    {
+      "name": "ordercli",
+      "description": "Foodora-only CLI for checking past orders and active order status (Deliveroo WIP).",
+      "source": "bundled"
+    },
+    {
+      "name": "peekaboo",
+      "description": "Capture and automate macOS UI with the Peekaboo CLI.",
+      "source": "bundled"
+    },
+    {
+      "name": "sag",
+      "description": "ElevenLabs text-to-speech with mac-style say UX.",
+      "source": "bundled"
+    },
+    {
+      "name": "session-logs",
+      "description": "Search and analyze your own session logs (older/parent conversations) using jq.",
+      "source": "bundled"
+    },
+    {
+      "name": "sherpa-onnx-tts",
+      "description": "Local text-to-speech via sherpa-onnx (offline, no cloud)",
+      "source": "bundled"
+    },
+    {
+      "name": "skill-creator",
+      "description": "Create or update AgentSkills. Use when designing, structuring, or packaging skills with scripts, references, and assets.",
+      "source": "bundled"
+    },
+    {
+      "name": "slack",
+      "description": "Use when you need to control Slack from OpenClaw via the slack tool, including reacting to messages or pinning/unpinning items in Slack channels or DMs.",
+      "source": "bundled"
+    },
+    {
+      "name": "songsee",
+      "description": "Generate spectrograms and feature-panel visualizations from audio with the songsee CLI.",
+      "source": "bundled"
+    },
+    {
+      "name": "sonoscli",
+      "description": "Control Sonos speakers (discover/status/play/volume/group).",
+      "source": "bundled"
+    },
+    {
+      "name": "spotify-player",
+      "description": "Terminal Spotify playback/search via spogo (preferred) or spotify_player.",
+      "source": "bundled"
+    },
+    {
+      "name": "summarize",
+      "description": "Summarize or extract text/transcripts from URLs, podcasts, and local files (great fallback for “transcribe this YouTube/video”).",
+      "source": "bundled"
+    },
+    {
+      "name": "things-mac",
+      "description": "Manage Things 3 via the `things` CLI on macOS (add/update projects+todos via URL scheme; read/search/list from the local Things database). Use when a user asks OpenClaw to add a task to Things, list inbox/today/upcoming, search tasks, or inspect projects/areas/tags.",
+      "source": "bundled"
+    },
+    {
+      "name": "tmux",
+      "description": "Remote-control tmux sessions for interactive CLIs by sending keystrokes and scraping pane output.",
+      "source": "bundled"
+    },
+    {
+      "name": "trello",
+      "description": "Manage Trello boards, lists, and cards via the Trello REST API.",
+      "source": "bundled"
+    },
+    {
+      "name": "video-frames",
+      "description": "Extract frames or short clips from videos using ffmpeg.",
+      "source": "bundled"
+    },
+    {
+      "name": "voice-call",
+      "description": "Start voice calls via the OpenClaw voice-call plugin.",
+      "source": "bundled"
+    },
+    {
+      "name": "wacli",
+      "description": "Send WhatsApp messages to other people or search/sync WhatsApp history via the wacli CLI (not for normal user chats).",
+      "source": "bundled"
+    },
+    {
+      "name": "weather",
+      "description": "Get current weather and forecasts (no API key required).",
+      "source": "bundled"
+    }
+  ],
+  "tools": [
+    {
+      "name": "1password",
+      "description": "Set up and use 1Password CLI (op). Use when installing the CLI, enabling desktop app integration, signing in (single or multi-account), or reading/injecting/running secrets via op. (https://developer.1password.com/docs/cli/get-started/)",
+      "hasSchema": true
+    },
+    {
+      "name": "apple_notes",
+      "description": "Manage Apple Notes via the `memo` CLI on macOS (create, view, edit, delete, search, move, and export notes). Use when a user asks OpenClaw to add a note, list notes, search notes, or manage note folders. (https://github.com/antoniorodr/memo)",
+      "hasSchema": true
+    },
+    {
+      "name": "apple_reminders",
+      "description": "Manage Apple Reminders via the `remindctl` CLI on macOS (list, add, edit, complete, delete). Supports lists, date filters, and JSON/plain output. (https://github.com/steipete/remindctl)",
+      "hasSchema": true
+    },
+    {
+      "name": "bear_notes",
+      "description": "Create, search, and manage Bear notes via grizzly CLI. (https://bear.app)",
+      "hasSchema": true
+    },
+    {
+      "name": "bird",
+      "description": "X/Twitter CLI for reading, searching, posting, and engagement via cookies. (https://bird.fast)",
+      "hasSchema": true
+    },
+    {
+      "name": "blogwatcher",
+      "description": "Monitor blogs and RSS/Atom feeds for updates using the blogwatcher CLI. (https://github.com/Hyaxia/blogwatcher)",
+      "hasSchema": true
+    },
+    {
+      "name": "blucli",
+      "description": "BluOS CLI (blu) for discovery, playback, grouping, and volume. (https://blucli.sh)",
+      "hasSchema": true
+    },
+    {
+      "name": "bluebubbles",
+      "description": "Use when you need to send or manage iMessages via BlueBubbles (recommended iMessage integration). Calls go through the generic message tool with channel=\"bluebubbles\".",
+      "hasSchema": true
+    },
+    {
+      "name": "camsnap",
+      "description": "Capture frames or clips from RTSP/ONVIF cameras. (https://camsnap.ai)",
+      "hasSchema": true
+    },
+    {
+      "name": "clawhub",
+      "description": "Use the ClawHub CLI to search, install, update, and publish agent skills from clawhub.com. Use when you need to fetch new skills on the fly, sync installed skills to latest or a specific version, or publish new/updated skill folders with the npm-installed clawhub CLI.",
+      "hasSchema": true
+    },
+    {
+      "name": "coding_agent",
+      "description": "Run Codex CLI, Claude Code, OpenCode, or Pi Coding Agent via background process for programmatic control.",
+      "hasSchema": true
+    },
+    {
+      "name": "discord",
+      "description": "Use when you need to control Discord from OpenClaw via the discord tool: send messages, react, post or upload stickers, upload emojis, run polls, manage threads/pins/search, create/edit/delete channels and categories, fetch permissions or member/role/channel info, set bot presence/activity, or handle moderation actions in Discord DMs or channels.",
+      "hasSchema": true
+    },
+    {
+      "name": "eightctl",
+      "description": "Control Eight Sleep pods (status, temperature, alarms, schedules). (https://eightctl.sh)",
+      "hasSchema": true
+    },
+    {
+      "name": "food_order",
+      "description": "Reorder Foodora orders + track ETA/status with ordercli. Never confirm without explicit user approval. Triggers: order food, reorder, track ETA. (https://ordercli.sh)",
+      "hasSchema": true
+    },
+    {
+      "name": "gemini",
+      "description": "Gemini CLI for one-shot Q&A, summaries, and generation. (https://ai.google.dev/)",
+      "hasSchema": true
+    },
+    {
+      "name": "gifgrep",
+      "description": "Search GIF providers with CLI/TUI, download results, and extract stills/sheets. (https://gifgrep.com)",
+      "hasSchema": true
+    },
+    {
+      "name": "github",
+      "description": "Interact with GitHub using the `gh` CLI. Use `gh issue`, `gh pr`, `gh run`, and `gh api` for issues, PRs, CI runs, and advanced queries.",
+      "hasSchema": true
+    },
+    {
+      "name": "gog",
+      "description": "Google Workspace CLI for Gmail, Calendar, Drive, Contacts, Sheets, and Docs. (https://gogcli.sh)",
+      "hasSchema": true
+    },
+    {
+      "name": "goplaces",
+      "description": "Query Google Places API (New) via the goplaces CLI for text search, place details, resolve, and reviews. Use for human-friendly place lookup or JSON output for scripts. (https://github.com/steipete/goplaces)",
+      "hasSchema": true
+    },
+    {
+      "name": "healthcheck",
+      "description": "Host security hardening and risk-tolerance configuration for OpenClaw deployments. Use when a user asks for security audits, firewall/SSH/update hardening, risk posture, exposure review, OpenClaw cron scheduling for periodic checks, or version status checks on a machine running OpenClaw (laptop, workstation, Pi, VPS).",
+      "hasSchema": true
+    },
+    {
+      "name": "himalaya",
+      "description": "CLI to manage emails via IMAP/SMTP. Use `himalaya` to list, read, write, reply, forward, search, and organize emails from the terminal. Supports multiple accounts and message composition with MML (MIME Meta Language). (https://github.com/pimalaya/himalaya)",
+      "hasSchema": true
+    },
+    {
+      "name": "imsg",
+      "description": "iMessage/SMS CLI for listing chats, history, watch, and sending. (https://imsg.to)",
+      "hasSchema": true
+    },
+    {
+      "name": "local_places",
+      "description": "Search for places (restaurants, cafes, etc.) via Google Places API proxy on localhost. (https://github.com/Hyaxia/local_places)",
+      "hasSchema": true
+    },
+    {
+      "name": "mcporter",
+      "description": "Use the mcporter CLI to list, configure, auth, and call MCP servers/tools directly (HTTP or stdio), including ad-hoc servers, config edits, and CLI/type generation. (http://mcporter.dev)",
+      "hasSchema": true
+    },
+    {
+      "name": "model_usage",
+      "description": "Use CodexBar CLI local cost usage to summarize per-model usage for Codex or Claude, including the current (most recent) model or a full model breakdown. Trigger when asked for model-level usage/cost data from codexbar, or when you need a scriptable per-model summary from codexbar cost JSON.",
+      "hasSchema": true
+    },
+    {
+      "name": "nano_banana_pro",
+      "description": "Generate or edit images via Gemini 3 Pro Image (Nano Banana Pro). (https://ai.google.dev/)",
+      "hasSchema": true
+    },
+    {
+      "name": "nano_pdf",
+      "description": "Edit PDFs with natural-language instructions using the nano-pdf CLI. (https://pypi.org/project/nano-pdf/)",
+      "hasSchema": true
+    },
+    {
+      "name": "notion",
+      "description": "Notion API for creating and managing pages, databases, and blocks. (https://developers.notion.com)",
+      "hasSchema": true
+    },
+    {
+      "name": "obsidian",
+      "description": "Work with Obsidian vaults (plain Markdown notes) and automate via obsidian-cli. (https://help.obsidian.md)",
+      "hasSchema": true
+    },
+    {
+      "name": "openai_image_gen",
+      "description": "Batch-generate images via OpenAI Images API. Random prompt sampler + `index.html` gallery. (https://platform.openai.com/docs/api-reference/images)",
+      "hasSchema": true
+    },
+    {
+      "name": "openai_whisper",
+      "description": "Local speech-to-text with the Whisper CLI (no API key). (https://openai.com/research/whisper)",
+      "hasSchema": true
+    },
+    {
+      "name": "openai_whisper_api",
+      "description": "Transcribe audio via OpenAI Audio Transcriptions API (Whisper). (https://platform.openai.com/docs/guides/speech-to-text)",
+      "hasSchema": true
+    },
+    {
+      "name": "openhue",
+      "description": "Control Philips Hue lights/scenes via the OpenHue CLI. (https://www.openhue.io/cli)",
+      "hasSchema": true
+    },
+    {
+      "name": "oracle",
+      "description": "Best practices for using the oracle CLI (prompt + file bundling, engines, sessions, and file attachment patterns). (https://askoracle.dev)",
+      "hasSchema": true
+    },
+    {
+      "name": "ordercli",
+      "description": "Foodora-only CLI for checking past orders and active order status (Deliveroo WIP). (https://ordercli.sh)",
+      "hasSchema": true
+    },
+    {
+      "name": "peekaboo",
+      "description": "Capture and automate macOS UI with the Peekaboo CLI. (https://peekaboo.boo)",
+      "hasSchema": true
+    },
+    {
+      "name": "sag",
+      "description": "ElevenLabs text-to-speech with mac-style say UX. (https://sag.sh)",
+      "hasSchema": true
+    },
+    {
+      "name": "session_logs",
+      "description": "Search and analyze your own session logs (older/parent conversations) using jq.",
+      "hasSchema": true
+    },
+    {
+      "name": "sherpa_onnx_tts",
+      "description": "Local text-to-speech via sherpa-onnx (offline, no cloud)",
+      "hasSchema": true
+    },
+    {
+      "name": "skill_creator",
+      "description": "Create or update AgentSkills. Use when designing, structuring, or packaging skills with scripts, references, and assets.",
+      "hasSchema": true
+    },
+    {
+      "name": "slack",
+      "description": "Use when you need to control Slack from OpenClaw via the slack tool, including reacting to messages or pinning/unpinning items in Slack channels or DMs.",
+      "hasSchema": true
+    },
+    {
+      "name": "songsee",
+      "description": "Generate spectrograms and feature-panel visualizations from audio with the songsee CLI. (https://github.com/steipete/songsee)",
+      "hasSchema": true
+    },
+    {
+      "name": "sonoscli",
+      "description": "Control Sonos speakers (discover/status/play/volume/group). (https://sonoscli.sh)",
+      "hasSchema": true
+    },
+    {
+      "name": "spotify_player",
+      "description": "Terminal Spotify playback/search via spogo (preferred) or spotify_player. (https://www.spotify.com)",
+      "hasSchema": true
+    },
+    {
+      "name": "summarize",
+      "description": "Summarize or extract text/transcripts from URLs, podcasts, and local files (great fallback for “transcribe this YouTube/video”). (https://summarize.sh)",
+      "hasSchema": true
+    },
+    {
+      "name": "things_mac",
+      "description": "Manage Things 3 via the `things` CLI on macOS (add/update projects+todos via URL scheme; read/search/list from the local Things database). Use when a user asks OpenClaw to add a task to Things, list inbox/today/upcoming, search tasks, or inspect projects/areas/tags. (https://github.com/ossianhempel/things3-cli)",
+      "hasSchema": true
+    },
+    {
+      "name": "tmux",
+      "description": "Remote-control tmux sessions for interactive CLIs by sending keystrokes and scraping pane output.",
+      "hasSchema": true
+    },
+    {
+      "name": "trello",
+      "description": "Manage Trello boards, lists, and cards via the Trello REST API. (https://developer.atlassian.com/cloud/trello/rest/)",
+      "hasSchema": true
+    },
+    {
+      "name": "video_frames",
+      "description": "Extract frames or short clips from videos using ffmpeg. (https://ffmpeg.org)",
+      "hasSchema": true
+    },
+    {
+      "name": "voice_call",
+      "description": "Start voice calls via the OpenClaw voice-call plugin.",
+      "hasSchema": true
+    },
+    {
+      "name": "wacli",
+      "description": "Send WhatsApp messages to other people or search/sync WhatsApp history via the wacli CLI (not for normal user chats). (https://wacli.sh)",
+      "hasSchema": true
+    },
+    {
+      "name": "weather",
+      "description": "Get current weather and forecasts (no API key required). (https://wttr.in/:help)",
+      "hasSchema": true
+    }
+  ]
+}
