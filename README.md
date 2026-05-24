@@ -23,7 +23,7 @@ import { Agent } from '@strands-agents/sdk'
 import { BedrockModel } from '@strands-agents/sdk'
 import { loadSkills, convertSkillsToTools } from 'clawskills-strands'
 
-// Load all 52 bundled OpenClaw skills (included with package)
+// Load all 53 bundled OpenClaw skills (included with package)
 const skills = await loadSkills({
   useBundled: true
 })
@@ -43,7 +43,7 @@ await agent.invoke('Get the weather for London')
 
 ## Features
 
-- ✅ **52 Bundled Skills**: All OpenClaw skills included and ready to use
+- ✅ **53 Bundled Skills**: All OpenClaw skills included and ready to use
 - ✅ **Skill Loader**: Load skills from bundled package or external directories
 - ✅ **Skill Parser**: Parse SKILL.md files with frontmatter and JSON5 metadata
 - ✅ **Tool Converter**: Automatically convert skills to executable Strands tools
