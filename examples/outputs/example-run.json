@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-02-06T07:38:16.377Z",
-  "skillsLoaded": 52,
-  "toolsCreated": 52,
+  "timestamp": "2026-05-24T22:37:20.801Z",
+  "skillsLoaded": 53,
+  "toolsCreated": 53,
   "skills": [
     {
       "name": "1password",
@@ -241,6 +241,11 @@
     {
       "name": "trello",
       "description": "Manage Trello boards, lists, and cards via the Trello REST API.",
+      "source": "bundled"
+    },
+    {
+      "name": "tweetclaw",
+      "description": "X/Twitter automation through the @xquik/tweetclaw OpenClaw plugin. Use it to search tweets, search tweet replies, post tweets, post tweet replies, export followers, look up users, upload and download media, send direct messages, monitor tweets, create webhooks, and run giveaway draws through structured Xquik endpoints.",
       "source": "bundled"
     },
     {
@@ -503,6 +508,11 @@
     {
       "name": "trello",
       "description": "Manage Trello boards, lists, and cards via the Trello REST API. (https://developer.atlassian.com/cloud/trello/rest/)",
+      "hasSchema": true
+    },
+    {
+      "name": "tweetclaw",
+      "description": "X/Twitter automation through the @xquik/tweetclaw OpenClaw plugin. Use it to search tweets, search tweet replies, post tweets, post tweet replies, export followers, look up users, upload and download media, send direct messages, monitor tweets, create webhooks, and run giveaway draws through structured Xquik endpoints. (https://github.com/Xquik-dev/tweetclaw)",
       "hasSchema": true
     },
     {
